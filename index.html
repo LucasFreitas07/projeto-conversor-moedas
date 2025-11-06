@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conversor de moedas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <img class="logo" src="./Assets/logo.gif" alt="logo-conversor" />
+    <main>
+      <label>
+        <p>Converter <b>De</b></p>
+          <select class="currency-select-origin">
+        <option value="BRL" selected>R$ Real Brasileiro</option>
+        <option value="USD">US$ Dólar Americano</option>
+        <option value="EUR">€ Euro</option>
+        <option value="CHF">Fr Franco Suíço</option>
+        <option value="ARS">ARS Peso Argentino</option>
+        <option value="JPY">¥ Iene Japonês</option>
+        <option value="GBP">£ Libra Esterlina</option>
+        <option value="CNY">¥ Yuan Chinês</option>
+        </select>
+      </label>
+      <label>
+        <p>Converter <b>Para</b></p>
+    <select class="currency-select-destination"> 
+        <option value="USD">US$ Dólar Americano</option>
+        <option value="EUR">€ Euro</option>
+        <option value="CHF">Fr Franco Suíço</option>
+        <option value="ARS">ARS Peso Argentino</option>
+        <option value="JPY">¥ Iene Japonês</option>
+        <option value="GBP">£ Libra Esterlina</option>
+        <option value="CNY">¥ Yuan Chinês</option>
+        <option value="BRL" selected>R$ Real Brasileiro</option>
+        </select>
+      </label>
+      <label>
+        <p>Valor</p>
+        <input class="input-currency" placeholder="0,00" />
+      </label>
+      <button class="convert-button">Converter</button>
+      <section>
+        <div class="currency-box">
+          <img class="currency-img-origin" src="./assets/real.png" alt="logo-real" />
+          <p id="currency-name-origin">Real</p>
+          <p class="currency-value-to-convert">R$ 0,00</p>
+        </div>
+
+        <img class="arrow" src="./Assets/arrow.png" alt="arrow" />
+
+        <div class="currency-box">
+          <img class="currency-img-destination" src="./assets/dolar.png" alt="logo-dolar" />
+          <p id="currency-name-destination">Dólar</p>
+          <p class="currency-value">US$ 0,00</p>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="./script.js"></script>
+</html>
